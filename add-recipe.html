@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head viewport>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="add-recipe.css">
+</head>
+<body>
+    <form action="#" method="get">
+    <h1>הוספת מתכון</h1>
+    <div class="field">
+    <label for="title">שם המתכון</label>
+    <input type="text" id="title" name="title" placeholder="למשל: עוגת תפוחים" required >
+</div>
+
+    <fieldset > 
+        <legend>סוג המנה</legend>
+        <div class="option"> 
+            <span class="option">
+    <label for="meat">בשרי</label>
+    <input type="radio" id="meat" name="ra"  >
+    <label for="dairy">חלבי</label>
+    <input type="radio" id="dairy" name="ra"  >
+    <label for="parve">פרווה</label>
+    <input type="radio" id="parve" name="ra"  >
+    </span>
+    </div>
+     </fieldset>
+<div class="row">
+<div class="field">
+    <label for="category">קטגוריה</label>
+     
+    <select name="category" id="category">
+        <option value="100">מרקים</option>
+        <option value="101">עיקריות</option>
+        <option value="102">סלטים</option>
+        <option value="103">מאפים</option>
+        <option value="104">קינוחים</option>
+    </select>
+</div>
+<div class="field">
+    <label for="ti"> זמן הכנה</label>
+    <input type="time" id="ti" name="ti" value="00:10" max="05:00" required>
+</div>
+<div class="field">
+    <label for="ma">מספר מנות</label>
+    <input type="number" id="ma" name="ma" min="1" max="50" value="4" >
+</div>
+</div>
+<div class="field">
+    <label for="product">מצריכם</label>
+     <textarea name="product" id="product" rows="5" required></textarea>
+</div>
+<div class="field">
+    <label for="make">אופן ההכנה</label>
+   <textarea name="make" id="make" rows="6" required></textarea>
+</div>
+<fieldset>
+    <legend>מתאים ל</legend>
+<div class="option">
+<span class="option">
+     
+    <label for="holidays">חגים</label>
+    <input type="checkbox" id="holidays" name="suit"  >
+    <label for="kids">ילדים</label>
+    <input type="checkbox" id="kids" name="suit"  >
+    <label for="quick">הכנה מהירה</label>
+    <input type="checkbox" id="quick" name="suit"  >
+    </span>
+</div>
+</fieldset>
+<div class="field">
+    <label for="file"> תמונה של המנה</label>
+    <input type="file" id="file" name="file"  >
+</div>
+<div>
+    <button>שמירת המתכון</button>
+</div>
+
+</form>
+
+
+</body>
+</html>
